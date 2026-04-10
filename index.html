@@ -11,40 +11,28 @@
         }
 
         body {
-            margin: 0;
-            padding: 0;
+            margin: 60px auto;
+            padding: 0 20px;
+            max-width: 500px;
             font-family: 'MyCustomFont', sans-serif;
-            background: #fff;
-            display: flex;
-            justify-content: center;
-            align-items: center;
+            color: #999999;
             min-height: 100vh;
+            box-sizing: border-box;
             background-image: url('https://cdn.discordapp.com/attachments/732714336862339103/1243396935340003420/Scan_20-modified.jpeg?ex=66515322&is=665001a2&hm=95aae7390e71a18287cbd3e383f37e4ebd0434b83308bad24a97ebc3c223fa67&');
             background-size: cover;
             background-position: center;
             cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12'%3E%3Crect x='2' y='2' width='8' height='8' fill='%23999999'/%3E%3C/svg%3E") 6 6, auto;
         }
 
-        .card {
-            background: rgba(255, 255, 255, 0.9);
-            padding: 40px;
-            border-radius: 10px;
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            max-width: 400px;
-            width: 90%;
-        }
-
         h1 {
             font-size: 24px;
             font-weight: normal;
-            color: #999999;
             margin: 0 0 20px 0;
         }
 
         p {
             font-size: 16px;
             line-height: 1.6;
-            color: #999999;
             margin: 0 0 14px 0;
         }
 
@@ -57,14 +45,52 @@
         a:hover {
             color: #F28500;
         }
+
+        .card {
+            margin-top: 40px;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        button {
+            display: block;
+            width: 120px;
+            padding: 5px;
+            margin: 10px auto;
+            font-size: 16px;
+            font-family: 'MyCustomFont', sans-serif;
+            color: #999999;
+            background-color: #fff;
+            border: 3px solid #fff;
+            border-radius: 5px;
+            cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12'%3E%3Crect x='2' y='2' width='8' height='8' fill='%23999999'/%3E%3C/svg%3E") 6 6, auto;
+            transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #fff;
+            color: #F28500;
+            border-color: #F28500;
+            cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12'%3E%3Crect x='2' y='2' width='8' height='8' fill='%23F28500'/%3E%3C/svg%3E") 6 6, auto;
+        }
+
+        button:active {
+            background-color: #e0e0e0;
+            color: #F28500;
+            border-color: #bbb;
+        }
     </style>
 </head>
 <body>
+    <h1>hey, i'm nikhil.</h1>
+    <p>Placeholder intro line about who you are and what you do.</p>
+    <p>Most of my work is in <a href="#">projects</a>. A lot of it is also design-focused — you can see that <a href="#">here</a>.</p>
+    <p>The best way to reach me is by <a href="mailto:placeholder@example.com">email</a>.</p>
+
     <div class="card">
-        <h1>hey, i'm nikhil.</h1>
-        <p>Placeholder intro line about who you are and what you do.</p>
-        <p>Most of my work is in <a href="#">projects</a>. A lot of it is also design-focused — you can see that <a href="#">here</a>.</p>
-        <p>The best way to reach me is by <a href="mailto:placeholder@example.com">email</a>.</p>
+        <button onclick="window.location='mailto:placeholder@example.com'">CONTACT ME</button>
     </div>
 </body>
 </html>
