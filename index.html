@@ -68,10 +68,10 @@
             box-sizing: border-box;
         }
 
-        button {
+        .button {
             display: block;
-            width: auto;
-            padding: 5px;
+            width: fit-content;
+            padding: 5px 10px;
             margin: 10px auto;
             font-size: 16px;
             font-family: 'MyCustomFont', sans-serif;
@@ -79,18 +79,18 @@
             background-color: #f6f6f6;
             border: 3px solid #f6f6f6;
             border-radius: 5px;
+            text-decoration: none;
             cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12'%3E%3Crect x='2' y='2' width='8' height='8' fill='%23999999'/%3E%3C/svg%3E") 6 6, auto;
-            transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+            transition: color 0.3s, border-color 0.3s;
         }
 
-        button:hover {
-            background-color: #f6f6f6;
+        .button:hover {
             color: #F28500;
             border-color: #F28500;
             cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12'%3E%3Crect x='2' y='2' width='8' height='8' fill='%23F28500'/%3E%3C/svg%3E") 6 6, auto;
         }
 
-        button:active {
+        .button:active {
             background-color: #e0e0e0;
             color: #F28500;
             border-color: #bbb;
@@ -106,8 +106,8 @@
     </div>
 
     <div class="card">
-        <button onclick="window.location='mailto:placeholder@example.com'">placeholder@example.com</button>
-        <button onclick="window.open('https://github.com/epicn')">github.com/epicn</button>
+        <a class="button" href="mailto:placeholder@example.com">CONTACT ME</a>
+        <a class="button" href="https://github.com/epicn" target="_blank">GITHUB</a>
     </div>
 </body>
 </html>
